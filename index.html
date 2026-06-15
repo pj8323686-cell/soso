@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Best Friend Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section id="menu" class="screen active">
+    <div class="card">
+      <h1>🐱 Best Friend Game</h1>
+      <p>Pegue os corações, fuja dos corações partidos e vença todas as fases!</p>
+
+      <h3>Escolha seu personagem</h3>
+      <div class="choices">
+        <button class="skin selected" data-skin="🐱">🐱</button>
+        <button class="skin" data-skin="🐶">🐶</button>
+        <button class="skin" data-skin="🐻">🐻</button>
+      </div>
+
+      <h3>Dificuldade</h3>
+      <div class="choices">
+        <button class="difficulty selected" data-difficulty="facil">Fácil</button>
+        <button class="difficulty" data-difficulty="medio">Médio</button>
+        <button class="difficulty" data-difficulty="dificil">Difícil</button>
+      </div>
+
+      <p id="record">🏆 Recorde: 0</p>
+      <button id="startBtn" class="main-btn">Começar</button>
+    </div>
+  </section>
+
+  <section id="play" class="screen">
+    <div class="top">
+      <span id="phaseText">Fase 1</span>
+      <span id="scoreText">❤️ 0</span>
+      <span id="livesText">Vidas: ❤️❤️❤️</span>
+      <span id="timeText">⏱️ 60</span>
+      <span id="powerText">Power: nenhum</span>
+    </div>
+
+    <div id="gameArea">
+      <div id="player">🐱</div>
+    </div>
+
+    <div class="mobile-controls">
+      <button id="leftBtn">⬅️</button>
+      <button id="rightBtn">➡️</button>
+    </div>
+  </section>
+
+  <section id="win" class="screen">
+    <div class="card final-card">
+      <div class="confetti">🎉 ✨ 🎊 ✨ 🎉</div>
+      <div class="big">🐱</div>
+      <div class="heart">❤️</div>
+      <h1>BEST FRIEND</h1>
+      <p>Você venceu todas as fases da amizade!</p>
+      <p id="finalScore"></p>
+      <button onclick="location.reload()" class="main-btn">Jogar novamente</button>
+    </div>
+  </section>
+
+  <section id="lose" class="screen">
+    <div class="card">
+      <div class="big">😿</div>
+      <h1>Game Over</h1>
+      <p>Você quase conseguiu. Tente novamente!</p>
+      <button onclick="location.reload()" class="main-btn">Tentar de novo</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

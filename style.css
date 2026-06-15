@@ -1,0 +1,209 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffcce4, #fff1f8, #ffffff);
+  overflow: hidden;
+  text-align: center;
+}
+
+.screen {
+  display: none;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.screen.active {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  background: white;
+  padding: 25px;
+  border-radius: 28px;
+  box-shadow: 0 10px 30px #ff7eb955;
+}
+
+h1 {
+  color: #ff2f86;
+}
+
+h3 {
+  color: #444;
+  margin-top: 22px;
+}
+
+p {
+  color: #555;
+  font-size: 17px;
+}
+
+.choices {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 18px;
+  transition: 0.2s;
+}
+
+.skin {
+  font-size: 34px;
+  width: 70px;
+  height: 60px;
+  background: #ffe1ef;
+}
+
+.difficulty {
+  padding: 13px 18px;
+  background: #ffe1ef;
+  color: #ff2f86;
+  font-weight: bold;
+}
+
+.selected {
+  background: #ff5fa2 !important;
+  color: white;
+  transform: scale(1.05);
+}
+
+.main-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  background: #ff3f8b;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.main-btn:hover {
+  background: #ff1675;
+}
+
+.top {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 10px;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.top span {
+  background: white;
+  padding: 9px 12px;
+  border-radius: 18px;
+  color: #ff2f86;
+  font-weight: bold;
+  box-shadow: 0 4px 12px #ff8fbc44;
+}
+
+#play.active {
+  display: block;
+}
+
+#gameArea {
+  position: relative;
+  width: 96%;
+  max-width: 800px;
+  height: 65vh;
+  margin: auto;
+  background: linear-gradient(#ffffff, #ffe1ef);
+  border: 4px solid #ff8fbc;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px #ff7eb966;
+}
+
+#player {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  font-size: 42px;
+  transform: translateX(-50%);
+  z-index: 5;
+}
+
+.item {
+  position: absolute;
+  top: -45px;
+  font-size: 32px;
+  z-index: 3;
+}
+
+.mobile-controls {
+  margin-top: 14px;
+}
+
+.mobile-controls button {
+  font-size: 30px;
+  padding: 14px 32px;
+  margin: 0 10px;
+  background: #ff5fa2;
+  color: white;
+  box-shadow: 0 5px 12px #ff5fa266;
+}
+
+.big {
+  font-size: 100px;
+  animation: jump 1s infinite;
+}
+
+.heart {
+  font-size: 80px;
+  animation: pulse 1s infinite;
+}
+
+.final-card h1 {
+  font-size: 42px;
+}
+
+.confetti {
+  font-size: 32px;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.18);
+  }
+}
+
+@keyframes jump {
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@media (max-width: 600px) {
+  #gameArea {
+    height: 58vh;
+  }
+
+  .top span {
+    font-size: 13px;
+  }
+
+  #player {
+    font-size: 38px;
+  }
+
+  .mobile-controls button {
+    padding: 14px 26px;
+  }
+}
